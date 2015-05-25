@@ -1,1 +1,1 @@
-[Areas]() and [Tickets]() are Reservable
+[Areas]() and [Tickets]() are Reservable.
