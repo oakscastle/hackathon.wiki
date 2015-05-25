@@ -1,1 +1,1 @@
-Participants may be either Identities or Teams.
+Participants may be either [Users](https://github.com/oakscastle/hackathon/wiki/User-Model) or [Teams](https://github.com/oakscastle/hackathon/wiki/Team-Model).
