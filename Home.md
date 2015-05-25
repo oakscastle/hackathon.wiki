@@ -1,1 +1,1 @@
-Welcome to the hackathon wiki!
+For a project description, see the [README](//github.com/oakscastle/hackathon), or [view the progress](http://hack.oakscastle.org).
