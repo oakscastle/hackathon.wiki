@@ -1,0 +1,1 @@
+[Areas]() and [Tickets]() are Resources.
