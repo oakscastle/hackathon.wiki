@@ -1,0 +1,1 @@
+Participants may be either Identities or Teams.
